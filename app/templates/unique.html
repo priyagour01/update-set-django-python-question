@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Example!</title>
+</head>
+<body>
+    <h1>Original List (With Duplicates)</h1>
+    <p>{{ numbers }}</p>
+    <h2>Unique Numbers (Using Set)</h2>
+
+    <ul>
+        {% for num in unique_numbers %}
+        <li>{{ num }}</li>
+        {% endfor %}
+    </ul>
+    <br>
+    <a href="/subjects/">View Subjects</a>
+    
+</body>
+</html>
